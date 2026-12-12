@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="380" viewBox="0 0 1200 380" role="img" aria-label="Ilya Chuprov — Building software. Thinking in systems.">
+<style>
+  .bg{fill:#0b0d10}.grid{stroke:#252930;stroke-width:1}.primary{fill:#f4f4f5}.secondary{fill:#858b95}.accent{stroke:#a5b4fc}.line{stroke:#626c7a;stroke-width:1.6;fill:none}.small{font:500 16px ui-monospace,SFMono-Regular,Consolas,monospace;letter-spacing:2px}.headline{font:700 56px Arial,Helvetica,sans-serif;letter-spacing:-2px}.sub{font:400 18px Arial,Helvetica,sans-serif}
+  @media(prefers-color-scheme:light){.bg{fill:#f9fafb}.grid{stroke:#e5e7eb}.primary{fill:#111827}.secondary{fill:#606b78}.line{stroke:#8b96a3}.accent{stroke:#6366f1}}
+</style>
+<rect class="bg" width="1200" height="380"/>
+<g class="grid" opacity=".45">
+<path d="M0 0v380"/><path d="M50 0v380"/><path d="M100 0v380"/><path d="M150 0v380"/><path d="M200 0v380"/><path d="M250 0v380"/><path d="M300 0v380"/><path d="M350 0v380"/><path d="M400 0v380"/><path d="M450 0v380"/><path d="M500 0v380"/><path d="M550 0v380"/><path d="M600 0v380"/><path d="M650 0v380"/><path d="M700 0v380"/><path d="M750 0v380"/><path d="M800 0v380"/><path d="M850 0v380"/><path d="M900 0v380"/><path d="M950 0v380"/><path d="M1000 0v380"/><path d="M1050 0v380"/><path d="M1100 0v380"/><path d="M1150 0v380"/><path d="M1200 0v380"/>
+<path d="M0 0h1200"/><path d="M0 50h1200"/><path d="M0 100h1200"/><path d="M0 150h1200"/><path d="M0 200h1200"/><path d="M0 250h1200"/><path d="M0 300h1200"/><path d="M0 350h1200"/><path d="M0 400h1200"/>
+</g>
+<rect x="44" y="34" width="8" height="8" rx="1" fill="#818cf8"/>
+<text x="66" y="43" class="secondary small">ILYA CHUPROV / ENGINEERING</text>
+<text x="45" y="154" class="primary headline">Building software.</text>
+<text x="45" y="219" class="secondary headline">Thinking in systems.</text>
+<text x="47" y="270" class="secondary sub">Full-stack engineering / Product thinking / AI</text>
+<path d="M45 323H1155" class="grid"/>
+<text x="45" y="353" class="secondary small">EST. IN CURIOSITY</text>
+<text x="1155" y="353" text-anchor="end" class="secondary small">ALWAYS BUILDING · 2026</text>
+<g transform="translate(978 185)">
+<path class="line" d="M0-94L91-46 91 47 0 95-91 47-91-46Z M0-94V0M91-46L0 0-91-46M0 0V95 M-91 47L0 0 91 47"/>
+<path class="line" opacity=".55" stroke-dasharray="4 6" d="M-91-46L0 95 91-46 M-91 47L0-94 91 47"/>
+<circle r="5" fill="#818cf8"/><circle cy="-94" r="3" fill="#818cf8"/>
+</g></svg>
