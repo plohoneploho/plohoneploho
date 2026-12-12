@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="380" viewBox="0 0 1200 380" role="img" aria-label="Ilya Chuprov — Building software. Thinking in systems.">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="380" viewBox="0 0 1200 380" role="img" aria-label="Building software. Thinking in systems.">
 <style>
   .bg{fill:#0b0d10}.grid{stroke:#252930;stroke-width:1}.primary{fill:#f4f4f5}.secondary{fill:#858b95}.accent{stroke:#a5b4fc}.line{stroke:#626c7a;stroke-width:1.6;fill:none}.small{font:500 16px ui-monospace,SFMono-Regular,Consolas,monospace;letter-spacing:2px}.headline{font:700 56px Arial,Helvetica,sans-serif;letter-spacing:-2px}.sub{font:400 18px Arial,Helvetica,sans-serif}
   @media(prefers-color-scheme:light){.bg{fill:#f9fafb}.grid{stroke:#e5e7eb}.primary{fill:#111827}.secondary{fill:#606b78}.line{stroke:#8b96a3}.accent{stroke:#6366f1}}
@@ -9,7 +9,7 @@
 <path d="M0 0h1200"/><path d="M0 50h1200"/><path d="M0 100h1200"/><path d="M0 150h1200"/><path d="M0 200h1200"/><path d="M0 250h1200"/><path d="M0 300h1200"/><path d="M0 350h1200"/><path d="M0 400h1200"/>
 </g>
 <rect x="44" y="34" width="8" height="8" rx="1" fill="#818cf8"/>
-<text x="66" y="43" class="secondary small">ILYA CHUPROV / ENGINEERING</text>
+<text x="66" y="43" class="secondary small">PLOHONEPLOHO / ENGINEERING</text>
 <text x="45" y="154" class="primary headline">Building software.</text>
 <text x="45" y="219" class="secondary headline">Thinking in systems.</text>
 <text x="47" y="270" class="secondary sub">Full-stack engineering / Product thinking / AI</text>
