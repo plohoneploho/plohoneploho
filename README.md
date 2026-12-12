@@ -19,14 +19,7 @@ Docker · Kubernetes · AI / LLMs
 
 <br>
 
-<sub>02 / SELECTED WORK</sub>
-
-### [cnpg-mint](https://github.com/plohoneploho/cnpg-mint)
-A Kubernetes operator that continuously verifies CloudNativePG backups through isolated restore drills, integrity checks, and real RTO/RPO measurements.
-
-<br>
-
-<sub>03 / WHAT I BELIEVE</sub>
+<sub>02 / WHAT I BELIEVE</sub>
 
 > Complexity is easy. Simplicity takes engineering.
 
