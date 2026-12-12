@@ -1,6 +1,6 @@
 <div align="center">
 
-![Ilya Chuprov — Building software. Thinking in systems.](./assets/hero.svg)
+![Building software. Thinking in systems.](./assets/hero.svg)
 
 </div>
 
