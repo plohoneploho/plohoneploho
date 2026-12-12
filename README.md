@@ -1,6 +1,6 @@
 <div align="center">
 
-![Building software. Thinking in systems.](./assets/hero.svg)
+![Building software. Thinking in systems.](./assets/hero.png)
 
 </div>
 
